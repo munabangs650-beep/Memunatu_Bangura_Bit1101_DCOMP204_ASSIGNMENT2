@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExploreSalone — Discover Sierra Leone</title>
+<meta name="description" content="Discover, plan and book trips across Sierra Leone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c-7 0-12.5 5.4-12.5 12.2C7.5 24.6 20 37 20 37s12.5-12.4 12.5-21.8C32.5 8.4 27 3 20 3z" fill="#12623b"/><circle cx="20" cy="15" r="7.5" fill="#fff"/><path d="M12.8 17.5h14.4a7.5 7.5 0 0 1-14.4 0z" fill="#0e5f9c"/><circle cx="20" cy="12" r="2.6" fill="#f2b134"/></svg><span>Explore<b>Salone</b></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+    <ul class="menu"><li><a href="index.html" aria-current=page>Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn btn-primary" href="destinations.html">Plan My Trip</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero">
+  <img src="images/hero.jpg" alt="Aerial view of the Sierra Leone coast: a beach and fishing village beneath green mountains">
+  <div class="wrap">
+    <h1>Discover the beauty of Sierra Leone</h1>
+    <ul class="tags"><li>Beaches</li><li>Wildlife</li><li>Culture</li><li>Heritage</li></ul>
+    <p>Find destinations, compare tours and contact trusted local providers — all in one place.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="destinations.html">Explore Destinations →</a><a class="btn btn-light" href="about.html#how">How it works</a></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <form class="search-card" action="destinations.html" method="get" aria-labelledby="search-title">
+    <h2 id="search-title">Search destinations &amp; tours</h2>
+    <div class="search-grid">
+      <div><label for="s-dest">Destination</label>
+        <select id="s-dest" name="region"><option value="">Any region</option><option>Freetown</option><option>Western Area</option><option>Southern Province</option><option>Northern Province</option><option>Eastern Province</option></select></div>
+      <div><label for="s-date">Travel date</label><input id="s-date" name="date" type="date"></div>
+      <div><label for="s-budget">Budget (SLE)</label>
+        <select id="s-budget" name="budget"><option value="">Any budget</option><option>Under SLE 1,000</option><option>SLE 1,000 – 2,500</option><option>Over SLE 2,500</option></select></div>
+      <div><label for="s-exp">Experience</label>
+        <select id="s-exp" name="experience"><option value="">Any experience</option><option>Beach</option><option>Wildlife</option><option>Heritage</option><option>Adventure</option></select></div>
+      <button class="btn btn-green" type="submit">Search</button>
+    </div>
+  </form>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Featured destinations</h2><p class="lead">Hand-picked places travellers love, with clear prices and what’s included.</p></div><a class="btn btn-ghost" href="destinations.html">See all destinations</a></div>
+    <div class="grid grid-3"><article class="card">
+  <div class="card-img"><img src="images/tokeh.jpg" alt="Photo of Tokeh Beach" loading="lazy"><span class="badge">Beach</span></div>
+  <div class="card-body">
+    <h3>Tokeh Beach</h3>
+    <p class="meta">Western Area • 1 day</p>
+    <div class="card-foot"><span class="price">from SLE 850 <small>/ day trip</small></span><a class="btn btn-green" href="destinations.html#d-tokeh">View Details</a></div>
+  </div>
+</article><article class="card">
+  <div class="card-img"><img src="images/tiwai.jpg" alt="Photo of Tiwai Island Wildlife Sanctuary" loading="lazy"><span class="badge">Wildlife</span></div>
+  <div class="card-body">
+    <h3>Tiwai Island Wildlife Sanctuary</h3>
+    <p class="meta">Southern Province • 2 days, 1 night</p>
+    <div class="card-foot"><span class="price">from SLE 2,400 <small>/ 2 days</small></span><a class="btn btn-green" href="destinations.html#d-tiwai">View Details</a></div>
+  </div>
+</article><article class="card">
+  <div class="card-img"><img src="images/bunce.jpg" alt="Photo of Bunce Island Heritage Tour" loading="lazy"><span class="badge">Heritage</span></div>
+  <div class="card-body">
+    <h3>Bunce Island Heritage Tour</h3>
+    <p class="meta">Freetown • Half day</p>
+    <div class="card-foot"><span class="price">from SLE 1,200 <small>/ person</small></span><a class="btn btn-green" href="destinations.html#d-bunce">View Details</a></div>
+  </div>
+</article></div>
+    <p class="note">Listings, prices and contact details are sample content for demonstration.</p>
+  </div>
+</section>
+
+<section class="band green">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Choose your experience</h2><p class="lead">From white-sand beaches to rainforest islands, plan around what you love.</p></div></div>
+    <div class="exp">
+      <a href="destinations.html#results"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><circle cx="17" cy="6" r="2.5"/></svg><strong>Beaches</strong><span>Peninsula beaches and quiet islands</span></a>
+      <a href="destinations.html#results"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="18" cy="10" r="2"/><path d="M12 11c-3 0-6 4-6 6.5 0 2 2 2.5 3 2s2-.5 3-.5 2 0 3 .5 3 0 3-2c0-2.5-3-6.5-6-6.5z"/></svg><strong>Wildlife</strong><span>Primates, birds and protected forests</span></a>
+      <a href="destinations.html#results"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9h3V6h3v3h4V6h3v3h3v12zM10 21v-5h4v5"/></svg><strong>Heritage</strong><span>History, culture and memory</span></a>
+      <a href="destinations.html#results"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 20l7-12 4 6 3-4 6 10z"/></svg><strong>Adventure</strong><span>Treks, hikes and river trips</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="wrap">
+    <div class="section-head"><div><h2>Plan your trip in four steps</h2><p class="lead">No more scrolling through scattered posts. Everything you need to decide is on one page.</p></div></div>
+    <ol class="steps">
+      <li><h3>Search</h3><p>Pick a region, dates, budget and the kind of experience you want.</p></li>
+      <li><h3>Compare</h3><p>See prices, duration and what’s included side by side.</p></li>
+      <li><h3>Plan</h3><p>Open the details, check the itinerary and shortlist your favourites.</p></li>
+      <li><h3>Book</h3><p>Book the tour or send an enquiry straight to the provider.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap split">
+    <img src="images/people.jpg" alt="A visitor greeting local traders at a colourful market" loading="lazy">
+    <div>
+      <h2>Run a tour, hotel or guide service?</h2>
+      <p class="lead">List your business on ExploreSalone and reach local, diaspora and international travellers.</p>
+      <ul class="checks"><li>Publish tours, stays and guide services with clear prices</li><li>Receive booking requests and enquiries in one place</li><li>Manage and update your listings from a partner dashboard</li></ul>
+      <a class="btn btn-green" href="partner.html">List Your Business</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap"><div class="cta"><div><h2>Ready to explore Salone?</h2><p>Browse every destination, filter by budget and experience, and plan a trip you’ll remember.</p></div><a class="btn btn-primary" href="destinations.html">Plan My Trip</a></div></div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c-7 0-12.5 5.4-12.5 12.2C7.5 24.6 20 37 20 37s12.5-12.4 12.5-21.8C32.5 8.4 27 3 20 3z" fill="#12623b"/><circle cx="20" cy="15" r="7.5" fill="#fff"/><path d="M12.8 17.5h14.4a7.5 7.5 0 0 1-14.4 0z" fill="#0e5f9c"/><circle cx="20" cy="12" r="2.6" fill="#f2b134"/></svg><span>Explore<b>Salone</b></span></a>
+        <p>Discover, plan and book trips across Sierra Leone — beaches, wildlife, islands and heritage in one place.</p>
+        <div class="flag" aria-hidden="true"><i style="background:#1eb53a"></i><i style="background:#fff"></i><i style="background:#0072c6"></i></div>
+      </div>
+      <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3>For businesses</h3><ul><li><a href="partner.html">List Your Business</a></li><li><a href="partner.html#register">Register / Login</a></li><li><a href="design.html">Design documentation</a></li></ul></div>
+      <div><h3>Get in touch</h3><ul><li>info@exploresalone.sl</li><li>+232 76 000 000</li><li>Freetown, Sierra Leone</li><li><a href="contact.html">Privacy &amp; booking policy</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 ExploreSalone. All rights reserved.</span><span>Made for travellers in Salone and beyond.</span></div>
+  </div>
+</footer>
+</body>
+</html>

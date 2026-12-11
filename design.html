@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Documentation — ExploreSalone</title>
+<meta name="description" content="Project proposal, research, sitemap and wireframes for ExploreSalone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c-7 0-12.5 5.4-12.5 12.2C7.5 24.6 20 37 20 37s12.5-12.4 12.5-21.8C32.5 8.4 27 3 20 3z" fill="#12623b"/><circle cx="20" cy="15" r="7.5" fill="#fff"/><path d="M12.8 17.5h14.4a7.5 7.5 0 0 1-14.4 0z" fill="#0e5f9c"/><circle cx="20" cy="12" r="2.6" fill="#f2b134"/></svg><span>Explore<b>Salone</b></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+    <ul class="menu"><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="btn btn-primary" href="destinations.html">Plan My Trip</a></li></ul>
+  </nav>
+</header>
+<main id="main">
+
+<section class="page-hero">
+  <img src="images/hero.jpg" alt="">
+  <div class="wrap"><p class="crumbs"><a href="index.html">Home</a> / Design documentation</p><h1>Design documentation</h1><p>The proposal, research and Figma layouts behind ExploreSalone — a tourism website for discovering, planning and booking trips across Sierra Leone.</p></div>
+</section>
+<section class="band">
+  <div class="wrap" style="max-width:960px">
+    <ul class="toc"><li><a href="#proposal">1. Proposal</a></li><li><a href="#research">2. User research</a></li><li><a href="#ia">3. Information architecture</a></li><li><a href="#wireframes">4. Wireframes</a></li><li><a href="#prototype">5. Prototype</a></li><li><a href="#conclusion">6. Conclusion</a></li><li><a href="#references">7. References</a></li></ul>
+
+    <h2 id="proposal">1. Project proposal</h2>
+    <h3>Background</h3>
+    <p>Tourism is an important source of income, jobs and cultural exchange. Visitors and local travellers want to discover beaches, wildlife sanctuaries, islands and historic sites, but they also need to know prices, what is included, how to get there and who to contact. ExploreSalone brings this information together in a clear and organised online space for travellers and for tourism businesses such as tour operators, hotels and guides.</p>
+    <h3>Problem statement</h3>
+    <ul class="checks"><li>Tourism information is scattered across platforms, making destinations and tours hard to compare.</li><li>Essential details such as price, location, activities and inclusions are often missing.</li><li>Comparing destinations or packages against interests and budget takes time.</li><li>Tour operators, hotels and guides lack a simple, organised way to present their services.</li><li>Users need clear contact information and a straightforward way to enquire or book.</li></ul>
+    <h3>Proposed solution</h3>
+    <p>A responsive website with a home page and search, destination results with filters, destination details, Services and About pages, a Contact page with an enquiry form, a List Your Business entry point with registration/login and dashboard, and a Save to My Trip feature.</p>
+    <h3>Target users</h3>
+    <p>International tourists; local and diaspora travellers; families, students and groups; tour operators, hotels, lodges and guides; and website administrators.</p>
+
+    <h2 id="research" style="margin-top:56px">2. User research and requirements</h2>
+    <p>Before development, the design should be validated through short interviews with tourists and tourism businesses, a questionnaire about trip planning, and a review of existing travel websites.</p>
+    <h3>User needs</h3>
+    <div class="table-wrap"><table><thead><tr><th scope="col">User need</th><th scope="col">Why it matters</th><th scope="col">Website response</th></tr></thead><tbody><tr><td>Search by destination</td><td>Travellers often plan around a region, beach, park or attraction.</td><td>Destination/region search field and search results.</td></tr><tr><td>Compare prices</td><td>Visitors need to plan within a travel budget.</td><td>Budget range filter and clear tour and package prices.</td></tr><tr><td>Choose experience type</td><td>Travellers have different interests such as beaches, wildlife, culture or adventure.</td><td>Experience-type filter and tags on each listing.</td></tr><tr><td>Check what is included</td><td>Guides, transport, meals and accommodation affect value and convenience.</td><td>“Includes” filter and inclusions shown in destination details.</td></tr><tr><td>Contact or book</td><td>Users need to ask questions or confirm availability before travelling.</td><td>Book Tour / Send Enquiry actions and Contact page.</td></tr><tr><td>Publish a tourism business</td><td>Operators, hotels and guides need a simple way to reach visitors.</td><td>List Your Business, registration/login and partner dashboard.</td></tr></tbody></table></div>
+    <h3 style="margin-top:28px">User personas</h3>
+    <div class="grid grid-3" style="grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr))">
+      <div class="service"><h3>Persona 1: Tourist planning a trip</h3><p><b>Profile:</b> First-time visitor with a fixed budget, wanting beaches and wildlife on a one-week trip.</p><p><b>Goals:</b> Search by region and price, check inclusions, save favourites to a trip plan.</p><p><b>Frustrations:</b> Unclear prices, outdated information, messaging many providers.</p></div>
+      <div class="service"><h3>Persona 2: Tour operator</h3><p><b>Profile:</b> Local tour operator or guesthouse owner offering trips to popular destinations.</p><p><b>Goals:</b> Publish accurate tour details, manage listings, receive booking enquiries.</p><p><b>Frustrations:</b> Repeated questions, keeping information current, limited visibility.</p></div>
+    </div>
+
+    <h2 id="ia" style="margin-top:56px">3. Information architecture</h2>
+    <figure class="doc-fig"><img src="images/docs/sitemap.jpg" alt="ExploreSalone sitemap: Home leads to Explore Destinations, Tours and Services, About, Contact and List Your Business, each with sub-pages" loading="lazy"><figcaption><strong>Figure 1: Sitemap</strong>Pages and main user flows represented by the ExploreSalone Figma design.</figcaption></figure>
+    <figure class="doc-fig"><img src="images/docs/navigation.jpg" alt="ExploreSalone navigation structure diagram" loading="lazy"><figcaption><strong>Navigation structure</strong>A consistent top bar: the logo returns home; Home, Destinations, Services, About and Contact links; and a highlighted Plan My Trip button. The footer repeats main links and adds List Your Business. On small screens the menu collapses.</figcaption></figure>
+    <h3>User journey</h3>
+    <ol class="steps" style="grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))">
+      <li><p>The traveller opens the ExploreSalone home page.</p></li>
+      <li><p>They choose a region, travel dates, budget and experience type.</p></li>
+      <li><p>They view results and adjust filters for price, experience or inclusions.</p></li>
+      <li><p>They open a destination to review details and save it to My Trip.</p></li>
+      <li><p>They book the tour, send an enquiry, or use the Contact page.</p></li>
+      <li><p>A business uses List Your Business, registers, adds a listing and manages it.</p></li>
+    </ol>
+
+    <h2 id="wireframes" style="margin-top:56px">4. Wireframes and Figma page layouts</h2>
+    <figure class="doc-fig"><img src="images/docs/wf-home.jpg" alt="Figma wireframe — Figure 2: Home page" loading="lazy"><figcaption><strong>Figure 2: Home page</strong>Headline “Discover the Beauty of Sierra Leone”, an Explore Destinations action, a search area for destination, dates, budget and experience, and featured destination cards.</figcaption></figure><figure class="doc-fig"><img src="images/docs/wf-results.jpg" alt="Figma wireframe — Figure 3: Destination search results" loading="lazy"><figcaption><strong>Figure 3: Destination search results</strong>Filters for region, price range, experience type and inclusions, with each result shown as a horizontal row and a View Details button.</figcaption></figure><figure class="doc-fig"><img src="images/docs/wf-services.jpg" alt="Figma wireframe — Figure 4: Services page" loading="lazy"><figcaption><strong>Figure 4: Services page</strong>Destination search, tour packages, hotels and lodges, and local guides — each with an icon, short explanation and View Details action.</figcaption></figure><figure class="doc-fig"><img src="images/docs/wf-about.jpg" alt="Figma wireframe — Figure 5: About page" loading="lazy"><figcaption><strong>Figure 5: About page</strong>A large image paired with a “Who We Are” description, followed by the How It Works sequence: search, compare, plan and book.</figcaption></figure><figure class="doc-fig"><img src="images/docs/wf-contact.jpg" alt="Figma wireframe — Figure 6: Contact page" loading="lazy"><figcaption><strong>Figure 6: Contact page</strong>Contact details (email, telephone, office, opening hours) separated from an enquiry form with a clear Send Message button.</figcaption></figure>
+
+    <h2 id="prototype" style="margin-top:56px">5. Interactive prototype</h2>
+    <h3>Suggested prototype interactions</h3>
+    <div class="table-wrap"><table><thead><tr><th scope="col">Action</th><th scope="col">Destination / response</th><th scope="col">Purpose</th></tr></thead><tbody><tr><td>ExploreSalone logo</td><td>Home page</td><td>Return to the start.</td></tr><tr><td>Explore Destinations / Search</td><td>Destination search results</td><td>Show matching destinations and tours.</td></tr><tr><td>Filter controls</td><td>Updated results</td><td>Narrow options by region, budget, experience type and inclusions.</td></tr><tr><td>View Details</td><td>Destination or tour details</td><td>Show full information, prices and what is included.</td></tr><tr><td>Save to My Trip</td><td>My Trip planner</td><td>Help users shortlist and plan places to visit.</td></tr><tr><td>List Your Business</td><td>Register / Login</td><td>Identify tourism businesses before listing.</td></tr><tr><td>Add Listing</td><td>Listing form, then partner dashboard</td><td>Allow businesses to publish and manage tours, stays or guide services.</td></tr><tr><td>Send Message / Book Tour</td><td>Confirmation or error message</td><td>Give clear feedback after an enquiry or booking request.</td></tr></tbody></table></div>
+    <h3 style="margin-top:28px">Visual style and accessibility</h3>
+    <ul class="checks"><li>Consistent typeface, heading hierarchy, spacing and button style across pages.</li><li>Strong text contrast and large, readable button labels.</li><li>Real, appropriately sized destination photographs with descriptive alternative text.</li><li>Responsive layout so filters, cards and booking buttons work on phones and desktops.</li><li>Clearly labelled form fields with validation messages.</li><li>Lightweight pages and compressed images for limited mobile data.</li></ul>
+
+    <h2 id="conclusion" style="margin-top:56px">6. Conclusion</h2>
+    <p>ExploreSalone makes trip planning in Sierra Leone easier by bringing destination search, tour packages, prices, details and contact options into one interface, with a separate workflow for tourism businesses. The next stage is to test the design with tourists and businesses, connect the prototype interactions, check the mobile layout and confirm that destination and pricing information is accurate and trustworthy.</p>
+
+    <h2 id="references" style="margin-top:56px">7. References</h2>
+    <ul>
+      <li>Figma (n.d.) <i>Figma design and prototyping resources</i>. Available at: <a href="https://help.figma.com">https://help.figma.com</a></li>
+      <li>Krug, S. (2014) <i>Don’t Make Me Think, Revisited: A Common Sense Approach to Web Usability</i>. 3rd edn. Berkeley: New Riders.</li>
+      <li>Nielsen Norman Group (n.d.) <i>Articles on usability and user experience design</i>. Available at: <a href="https://www.nngroup.com">https://www.nngroup.com</a></li>
+      <li>Project source: ExploreSalone Figma design screens created for this assignment.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c-7 0-12.5 5.4-12.5 12.2C7.5 24.6 20 37 20 37s12.5-12.4 12.5-21.8C32.5 8.4 27 3 20 3z" fill="#12623b"/><circle cx="20" cy="15" r="7.5" fill="#fff"/><path d="M12.8 17.5h14.4a7.5 7.5 0 0 1-14.4 0z" fill="#0e5f9c"/><circle cx="20" cy="12" r="2.6" fill="#f2b134"/></svg><span>Explore<b>Salone</b></span></a>
+        <p>Discover, plan and book trips across Sierra Leone — beaches, wildlife, islands and heritage in one place.</p>
+        <div class="flag" aria-hidden="true"><i style="background:#1eb53a"></i><i style="background:#fff"></i><i style="background:#0072c6"></i></div>
+      </div>
+      <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h3>For businesses</h3><ul><li><a href="partner.html">List Your Business</a></li><li><a href="partner.html#register">Register / Login</a></li><li><a href="design.html">Design documentation</a></li></ul></div>
+      <div><h3>Get in touch</h3><ul><li>info@exploresalone.sl</li><li>+232 76 000 000</li><li>Freetown, Sierra Leone</li><li><a href="contact.html">Privacy &amp; booking policy</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 ExploreSalone. All rights reserved.</span><span>Made for travellers in Salone and beyond.</span></div>
+  </div>
+</footer>
+</body>
+</html>
